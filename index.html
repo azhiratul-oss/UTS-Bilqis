@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riview Skincare Facetology</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="image/FACETOLOGY.png">
+
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="TugasUTS.css">
+
+<style>
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  background-color: #f0abfc;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidebar a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 15px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #f1f1f1;
+}
+
+.sidebar .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 30px;
+  margin-left: 50px;
+}
+
+.openbtn {
+  font-size: 25px;
+  cursor: pointer;
+  background-color: #f0abfc;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+}
+
+.openbtn:hover {
+  background-color: #f0abfc;
+}
+
+#main {
+  transition: margin-left .5s;
+  padding: 16px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidebar {padding-top: 15px;}
+  .sidebar a {font-size: 18px;}
+}
+
+</style>
+
+
+</head>
+<body>
+    <script src="TugasUTS.js"></script>
+    
+    <!--navbar start-->
+    <nav class="navbar">
+        <a href="#" class="navbar-logo">Facetology</a>
+
+        <div class="navbar-nav active">
+            <a href="#">Home</a>
+            <a href="#about">Tentang Kami</a>
+            <a href="#products">Produk</a>
+            <a href="TugasUTS1.html">Blog</a>
+            <a href="#testimonial">Testimoni</a>
+            <a href="#contact">Kontak</a>
+        </div>
+
+        <div class="navbar-extra">
+            <div class="navbar-extra">
+        <div id="mySidebar" class="sidebar">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+            <a href="#">Home</a>
+            <a href="#about">Tentang Kami</a>
+            <a href="#products">Produk</a>
+            <a href="TugasUTS1.html">Blog</a>
+            <a href="#testimonial">Testimoni</a>
+            <a href="#contact">Kontak</a>
+        </div>
+
+        <div id="main">
+            <button class="openbtn" onclick="openNav()">☰</button>  
+        </div>
+        </div>
+    </nav>
+
+<br><br><br>
+
+<section class="hero">
+    <div class="hero-content">
+      <a href="#products" class="hero-btn">Temukan Produkmu</a>
+    </div>
+  </section>
+
+
+    <!--Home-->
+<section id="home" class="home">
+<section id="highlight" class="highlight-section">
+  <h2>Produk Andalan Kami</h2>
+  <div class="product-cards">
+    <div class="product-card">
+      <img src="image/facetology-sunscreen-anti-acne-1536x1536.webp" alt="Triple Care Sunscreen">
+      <h3>Triple Care Sunscreen</h3>
+      <p>Perlindungan maksimal dari sinar UV dan blue light dengan hasil akhir ringan.</p>
+    </div>
+    <div class="product-card">
+      <img src="image/Hydra Cleanser Micellar Water.jpg" alt="Micellar Water Calendula">
+      <h3>Micellar Water Calendula</h3>
+      <p>Pembersih lembut dengan kandungan bunga Calendula untuk kulit sehat bercahaya.</p>
+    </div>
+  </div>
+</section>
+</section>
+
+
+ <!--About us-->
+<section id="about" class="about">
+<section class="about-section">
+  <div class="about-container">
+    <div class="about-text">
+      <h2 style="margin-left: 1cm; margin-right: 1cm; text-align: justify;">Tentang Facetology</h2>
+      <p style="margin-left: 1cm; margin-right: 1cm; text-align: justify;">
+        Facetology adalah brand kecantikan lokal yang berkomitmen menghadirkan produk perawatan kulit 
+        yang efektif, aman, dan berkualitas tinggi. Kami percaya bahwa setiap individu berhak memiliki kulit sehat dan bercahaya alami. 
+        Melalui formulasi inovatif dan bahan aktif pilihan, Facetology hadir untuk mendukung kamu 
+        mencapai kulit impian tanpa rasa khawatir.
+      </p>
+      <p style="margin-left: 1cm; margin-right: 1cm; text-align: justify;">
+        Dengan filosofi <strong>“Smart Skin Science for Natural Beauty”</strong>, 
+        setiap produk Facetology dikembangkan melalui riset mendalam dan uji dermatologi, 
+        memastikan manfaat maksimal dengan hasil nyata. 
+        Kami percaya bahwa kecantikan sejati dimulai dari kulit yang dirawat dengan cinta dan ilmu.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img  src="image/facetology-lip-sunscreen.png" alt="Tentang Facetology">
+    </div>
+  </div>
+</section>
+
+    <div class="visi-misi">
+    <div class="visi">
+    <h2>Visi</h2>
+    <p>
+        Menjadi merek perawatan kulit terkemuka di Indonesia yang dikenal karena kualitas, inovasi, dan kemampuan untuk memberikan solusi perawatan kulit yang efektif dan aman untuk semua jenis kulit. 
+        Facetology bertujuan untuk menciptakan produk skincare yang tidak hanya memenuhi kebutuhan kecantikan, tetapi juga mendukung kepercayaan diri penggunanya.
+    </p>
+    </div>
+
+    <div class="misi">
+    <h2>Misi</h2>
+    <ul>
+    <li>Memberikan Perawatan Kulit yang Terpercaya</li>
+    <li>Inovasi dalam Setiap Produk</li>
+    <li>Mengedukasi Konsumen</li>
+    <li>Meningkatkan Aksesibilitas Produk Skincare</li>
+    <li>Mengutamakan Keamanan dan Kualitas</li>
+    </ul>
+    </div>
+    </div>
+</section>
+    
+<br>
+
+<!-- PRODUCTS -->
+  <section id="products" class="produk">
+    
+    <div class="card-container">
+        
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/facetology-lip-sunscreen.png" alt="lip sunscreen" />
+                    <h3>Lip Sunscreen</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Triple Care Lip Protector Sunscreen ini  memiliki sejumlah manfaat bagi Kesehatan bibir, diantaranya adalah bukan hanya melembabkan bibir secara lebih mendalam, namun juga mengunci kelembaban bibir kamu. Manfaat tambahan produk ini, selain menghadirkan perlindungan dengan adanya filter UV, produk ini juga memberikan kekuatan antioksidan bagi kesehatan bibir kamu.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/facetology-sunscreen-anti-acne-1536x1536.webp" alt="triple care sunscreen" />
+                    <h3>Triple Care Sunscreen</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Triple Care Sunscreen facetology dapat digunakan untuk semua type kulit,berbahan dasar air,Mudah meyerap dan tanpa white cast. Facetology Sunscreen bersifat hybrid dan dominan ke physical Sunscreen. Ditambah, produk Facetology diformulasikan dengan waterbased tech yang mudah menyerap ke kulit tanpa meninggalkan rasa greasy ataupun oily, tetapi tetap terhidrasi.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/Facetology-Triple-Care-Facial-Gel-Cleanser-1536x1536.jpeg" alt="gel cleanser" />
+                    <h3>Triple Care Facial Gel Cleanser</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Facetology Triple Care Facial Gel Cleanser merupakan produk facial wash yang dapat membersihkan kulit wajah Anda dari kotoran dan minyak dari dalam pori-pori. Menariknya, facial wash satu ini punya banyak hero ingredient yang bukan hanya bagus untuk membersihkan kulit wajah saja, tapi juga bikin kulit jadi lebih sehat dan menenangkan. Produk ini pun sangat aman untuk semua jenis kulit.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/Hydra Cleanser Micellar Water.jpg" alt="micellar water" />
+                    <h3>Hydra Cleanser Micellar Water</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Facetology Micellar Water ini merupakan pembersih lembut tanpa bilas yang mampu membersihkan kotoran, makeup, minyak, hanya dalam satu kali usap saja. Produk ini juga memiliki manfaat membersihkan secara lembut dan maksimal hingga lapisan kulit mendalam, menenangkan serta menghidrasi kulit wajah, dan istimewanya lagi, aman digunakan untuk semua jenis kulit, bahkan untuk kulit sensitif sekalipun.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/peeling serum.jpg" alt="peeling serum" />
+                    <h3>Peeling Serum Triple Care 13.5% Total Acids Purple</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Facetology Triple Care 13.5% Total Acids Purple Ranger Peeling Treatment mengandung kombinasi AHA, BHA, dan PHA yang berfungsi mengangkat sel kulit mati dan memudarkan bekas jerawat. Dilengkapi Pure Cica, Azeclair, dan D-Panthenol untuk menenangkan, mencerahkan, serta melembapkan kulit, sehingga wajah tampak lebih halus, sehat, dan segar.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/moisturizer.png" alt="moisturizer" />
+                    <h3>Triple Care Ceramoist</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Pelembap ini mengandung beberapa hero ingredients, diantaranya ada 8 Tipe Ceramide, 8 Tipe Hyaluronic Acid, 5 Tipe Peptide, Centella Asiatica, Panthenol, dan Probiotic.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/toner.png" alt="toner" />
+                    <h3>Triple Care ExfoLiquid Toner Exfoliating</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Facetology Triple Care ExfoLiquid diformulasikan dengan kombinasi antara exfoliating acids, Retinol dan Azeclair. Mengunakan teknologi SKINPERF LWG yang berfungsi sebagai exfoliant technology yang setiap 2% bekerja setara 8% AHA. Hero Ingredients : AHA BHA PHA LHA, PGA, Retinol, Azeclair, CICA, Hyaluronic Acid, Acne Buster </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/Triple Care Acne Calm Cleanser.webp" alt="Triple Care Acne Calm Cleanser" />
+                    <h3>Triple Care Acne Calm Cleanser</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Facetology Triple Care Acne Calm Cleanser mengandung Zinc Pyrithione, Salicylic Acid, dan Succinic Acid untuk mengatasi jerawat dan minyak berlebih. Diperkaya Allantoin, Panthenol, serta Centella Asiatica yang menenangkan dan menjaga kelembapan kulit, menjadikannya pembersih efektif tanpa membuat kulit kering.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/Triple Care Acne Calm Moisturizer 35 Gr.jpg" alt="Triple Care Acne Calm Moisturizer 35 Gr" />
+                    <h3>Triple Care Acne Calm Moisturizer 35 Gr</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Facetology Triple Care Acne Calm Cleanser mengandung Encapsulated Salicylic Acid dan Succinic Acid untuk membersihkan pori dan mengontrol minyak, serta Centella Asiatica, Madecassoside, dan Mugwort Extract untuk menenangkan dan mempercepat penyembuhan kulit.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="image/triple protection hybrid tech.webp" alt="BIG SIZE Triple Care Sunscreen Acne SPF 40 PA +++ 100ML" />
+                    <h3>BIG SIZE Triple Care Sunscreen Acne SPF 40 PA +++ 100ML</h3>
+                </div>
+                <div class="flip-card-back">
+                    <p>Facetology Triple Care Sunscreen SPF 40 PA +++ adalah tabir surya yang telah diformulasikan menggunakan Hybrid formulation dengan mengkolaborasikan dua tipe sunscreen yaitu physical sunscreen dan chemical sunscreen sehingga mampu memberikan perlindungan maksimal terhadap efek buruk ultraviolet.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+  </section>
+
+<br>
+
+<!--Testimoni-->
+<section>
+<section id="testimonial" class="testimoni">
+  <div class="testimoni-container">
+    <h2 class="judul-testimoni">Apa Kata Mereka?</h2>
+    <p class="subjudul">Beberapa pengalaman pengguna Facetology yang membagikan hasil nyata mereka 💜</p>
+
+<div class="testimoni-gallery"></div>
+    <img src="image/testimoni facetology (1).jpeg" alt="testimoni 1"> 
+    <img src="image/testimoni facetology (2).jpeg" alt="testimoni 2"> 
+    <img src="image/testimoni facetology (3).jpeg" alt="testimoni 3"> 
+    <img src="image/testimoni facetology (4).jpeg" alt="testimoni 4">
+    <img src="image/testimoni facetology (5).jpeg" alt="testimoni 5">
+    <img src="image/testimoni facetology (6).jpeg" alt="testimoni 6">
+</div>
+  </div>
+</section>
+
+<br>
+
+<section>
+    <section id="contact" class="section contact">
+    <h2 class="h2">Contact Us</h2>
+    <div class="contact">
+    <p><i class="fa-solid fa-envelope"></i> support@facetology.id</p>
+    <p><i class="fa-brands fa-whatsapp"></i> +62 812-3456-7890</p>
+    <p><i class="fa-solid fa-location-dot"></i> Jl. Kemang Raya No. 15, Jakarta Selatan</p>
+    </div></section>
+</section>
+
+
+
+<script>
+    feather.replace();
+</script>
+
+<script>
+function openNav() {
+  document.getElementById("mySidebar").style.width = "250px";
+  document.getElementById("main").style.marginLeft = "250px";
+}
+
+function closeNav() {
+  document.getElementById("mySidebar").style.width = "0";
+  document.getElementById("main").style.marginLeft= "0";
+}
+</script>
+
+
+</body>
+</html>
